@@ -1,0 +1,13 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap");
+@import "tailwindcss";
+@source "../**/*.vue";
+
+@theme {
+  --color-brand-dark: #0b1445;
+  --color-brand-accent: #14e0c0;
+  --color-brand-soft: #f4f7fb;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+body { @apply bg-white text-brand-dark antialiased; }
+.btn { @apply inline-flex items-center justify-center rounded-full bg-brand-accent px-5 py-2 text-sm font-semibold text-brand-dark transition hover:brightness-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-dark disabled:opacity-50; }
+.input { @apply w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm focus:border-brand-accent focus:outline-none focus:ring-2 focus:ring-brand-accent/40; }
